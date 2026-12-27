@@ -1,0 +1,16 @@
+Metadata-Version: 2.1
+Name: gns_api
+Version: 1.1.22
+Summary: api of SmartIT and ClearPass for ebay ITSS devops team
+Home-page: https://github.corp.ebay.com/OCIO-GNS/gns_api/
+Author: cwang14
+Author-email: cwang14@ebay.com
+Requires-Python: >=3.6
+Requires-Dist: retry>=0.9.2
+Requires-Dist: python-ldap>=3.4.3
+Requires-Dist: urllib3==1.25.11
+Requires-Dist: lxml==4.9.3
+Requires-Dist: pymongo==4.0.1
+Requires-Dist: mongomock==4.0.0
+Requires-Dist: tlslite-ng==0.8.2
+Requires-Dist: oauth2==1.9.0.post1

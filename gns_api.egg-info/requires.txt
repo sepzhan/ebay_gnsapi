@@ -1,0 +1,8 @@
+retry>=0.9.2
+python-ldap>=3.4.3
+urllib3==1.25.11
+lxml==4.9.3
+pymongo==4.0.1
+mongomock==4.0.0
+tlslite-ng==0.8.2
+oauth2==1.9.0.post1

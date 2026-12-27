@@ -1,0 +1,14 @@
+Django>=2.2.4
+httpretty>=1.0.5
+redis>=3.5.3
+requests>=2.22.0
+responses>=0.10.12
+setuptools>=62.4.0
+urllib3==1.26.12
+retry>=0.9.2
+python-ldap>=3.4.3
+lxml==4.9.3
+pymongo==4.0.1
+mongomock==4.0.0
+tlslite-ng==0.8.2
+oauth2==1.9.0.post1
